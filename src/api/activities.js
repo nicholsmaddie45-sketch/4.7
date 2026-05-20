@@ -21,8 +21,8 @@ export async function createActivity(token, activity) {
     throw Error("You must be signed in to create an activity.");
   }
 
-  const response = await fetch(API + "/activities", {
-    method: "POST",
+  const response = await fetch(API + "/activities/" + Id, {
+    method: "DELETE                ",
     headers: {
       "Content-Type": "application/json",
       Authorization: "Bearer " + token,
